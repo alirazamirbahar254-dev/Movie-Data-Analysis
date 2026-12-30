@@ -1,0 +1,18 @@
+# Movie Data Analysis — Questions
+
+Use `movie_data.csv` to answer the following questions in your notebook.
+
+1. How many movies are included in the dataset?
+2. Which genres appear most frequently?
+3. What is the average movie rating?
+4. Which movie has the highest rating?
+5. Which year has the highest number of movie releases?
+6. What is the average runtime of movies?
+7. Which movies have the highest revenue?
+8. What is the relationship between budget and revenue?
+9. Which genre has the highest average rating?
+10. How are movie ratings distributed?
+11. Is there a relationship between popularity and vote count?
+12. What are the main findings from the analysis?
+
+Dataset note: The movie records are synthetic sample data created for practicing data analysis. Movie titles are placeholders, not real film titles.
